@@ -32,7 +32,7 @@ The mandatory env variables are marked with "required"
 
 ### 4. Install dependencies
 ```bash
-poetry install
+poetry install --no-root
 ```
 ### 5. Run migrations
 ```bash
